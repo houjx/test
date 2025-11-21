@@ -5,6 +5,6 @@
   "installCommand": "npm install",
   "framework": "vite",
   "env": {
-    "GEMINI_API_KEY": "AIzaSyBJi5_VSi5Vo7k7oHJXwMYTvT9s0i5viD8"
+    "GEMINI_API_KEY": "11"
   }
 }
